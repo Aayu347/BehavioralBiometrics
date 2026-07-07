@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-"""
-Enhanced Biometric Auth with Tabs
-<500 lines - Complete working code
-"""
 
 import tkinter as tk
 from tkinter import ttk
